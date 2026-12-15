@@ -5,12 +5,12 @@
 class K12r < Formula
   desc "Command-line client for k12r, a Kubernetes access management platform"
   homepage "https://github.com/lbernardo/k12r"
-  version "0.5.0"
+  version "0.5.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/lbernardo/k12r/releases/download/v0.5.0/k12r_0.5.0_darwin_amd64.tar.gz"
-      sha256 "6f2589134df112f0b52e1e07756e26687241bb2cb9ff4ddebc725cc750f8bfa8"
+      url "https://github.com/lbernardo/k12r/releases/download/v0.5.1/k12r_0.5.1_darwin_amd64.tar.gz"
+      sha256 "fbacfff97693e54bc7dff4dbcac8f60cd2c890a72606b6ce82aaa698085e7b64"
 
       define_method(:install) do
         bin.install "k12r"
@@ -18,8 +18,8 @@ class K12r < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/lbernardo/k12r/releases/download/v0.5.0/k12r_0.5.0_darwin_arm64.tar.gz"
-      sha256 "da655f67bdf28a1f192db676940c46d11170f9f2ff8f68411c0e0ad257e3664d"
+      url "https://github.com/lbernardo/k12r/releases/download/v0.5.1/k12r_0.5.1_darwin_arm64.tar.gz"
+      sha256 "a58fe2a52963395514c5c33c5600515739c9a28cf985cd24b7ee8b380c449a81"
 
       define_method(:install) do
         bin.install "k12r"
@@ -30,16 +30,16 @@ class K12r < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lbernardo/k12r/releases/download/v0.5.0/k12r_0.5.0_linux_amd64.tar.gz"
-      sha256 "4c752d5113aace546913a2aa4aad3c25a786b91f4d4485b83a3aa306ee63cce1"
+      url "https://github.com/lbernardo/k12r/releases/download/v0.5.1/k12r_0.5.1_linux_amd64.tar.gz"
+      sha256 "8024ea84e2e0aa8069130457005dd6ba99a6eddd73ddc4e7dcccbe3c117f80de"
       define_method(:install) do
         bin.install "k12r"
         generate_completions_from_executable(bin/"k12r", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lbernardo/k12r/releases/download/v0.5.0/k12r_0.5.0_linux_arm64.tar.gz"
-      sha256 "093e38e7d2bb67e18acb6cd28a7663877efd69b275ea326a6a42f03db92f5669"
+      url "https://github.com/lbernardo/k12r/releases/download/v0.5.1/k12r_0.5.1_linux_arm64.tar.gz"
+      sha256 "28ef7cfd38317f4703080c6248bf6091a18de048ef4c3c915655d983ba454863"
       define_method(:install) do
         bin.install "k12r"
         generate_completions_from_executable(bin/"k12r", "completion")
